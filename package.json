@@ -1,0 +1,51 @@
+{
+  "name": "cofre-sk-2",
+  "version": "1.0.0",
+  "description": "cofre-sk (2)",
+  "author": "Maikon",
+  "private": true,
+  "main": "electron/main.cjs",
+  "portaDoPrograma": 7905,
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.maikonadvogadomgalt.cofresk2.pc",
+    "productName": "cofre-sk (2)",
+    "executableName": "cofre-sk-2",
+    "directories": {
+      "output": "release"
+    },
+    "asar": false,
+    "files": [
+      "**/*",
+      "!android/**",
+      "!.github/**",
+      "!release/**",
+      "!exe/**",
+      "!node_modules/.cache/**",
+      "!*.zip",
+      "!.sk/**",
+      "!apk.config.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "icons/icon-512.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "cofre-sk (2)",
+      "artifactName": "cofre-sk-2-Instalar.exe"
+    },
+    "portable": {
+      "artifactName": "cofre-sk-2-sem-instalar.exe"
+    }
+  }
+}
